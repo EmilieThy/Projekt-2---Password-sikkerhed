@@ -63,6 +63,7 @@ body {
   cursor: pointer;
   font-size: 1rem;
   font-family: quicksand, sans-serif;
+  font-weight: 600;
 }
 .app .card .choices button:hover {
   background: #64726b;
