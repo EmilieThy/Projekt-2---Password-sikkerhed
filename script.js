@@ -4,7 +4,7 @@ const choicesElement = document.querySelector("#choices");
 const scenes = {
   start: {
     title: "Oprettelse af login til en ny hjemmeside",
-    text: "Du skal til at shoppe online, men du kan ikke gennemføre købet, før du har oprettet en konto.",
+    text: "Du skal til at oprette dig på en nu studieplatform, som f.eks. Canvas. Du bliver derfor bedt om at lave et kodeord til din konto.",
     choices: [
       { text: "Genbruge samme kodeord, som jeg bruger til mail og mange andre konti", next: "samePassword" },
       { text: "Lave et nyt og unikt kodeord", next: "strongPassword" }
